@@ -8,3 +8,5 @@
 ![Normal user options](https://i.imgur.com/5J3BZzv.png)
 # Change user data
 ![Change user data](https://i.imgur.com/cSgmYu9.png)
+# Manage ads
+![Manage ads](https://i.imgur.com/poFj87r.png)
