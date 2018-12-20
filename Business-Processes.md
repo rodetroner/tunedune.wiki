@@ -6,3 +6,5 @@
 ![content creator](https://i.imgur.com/vHABuQc.png)
 # Normal user options
 ![Normal user options](https://i.imgur.com/5J3BZzv.png)
+# Change user data
+![Change user data](https://i.imgur.com/cSgmYu9.png)
